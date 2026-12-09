@@ -14,7 +14,7 @@ pub struct Arguments {
 pub fn arguments_parser() -> Result<Arguments, PathBuf> {
     let args: Vec<String> = env::args().collect();
     if args.len() < 3 {
-        return Err("Usage: ink <command> <file_name>".into());
+        return Err("Usage: noor <command> <file_name>".into());
     }
 
     let command = match args[1].as_str() {
