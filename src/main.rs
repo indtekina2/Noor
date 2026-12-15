@@ -1,5 +1,3 @@
-use std::{path::PathBuf};
-
 mod cli;
 
 fn main() {

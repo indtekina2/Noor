@@ -1,6 +1,6 @@
 use std::fs::File;
 use std::io::{BufReader, prelude::*};
-use std::path::{Path, PathBuf};
+use std::path::{PathBuf};
 
 pub struct NoorFile {
     pub file_name: PathBuf,

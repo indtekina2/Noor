@@ -1,6 +1,7 @@
 pub mod cli;
 pub mod reader;
 pub mod commands;
+pub mod lexer;
 
 pub fn run() -> Result<(), Box<dyn std::error::Error>> {
     let arguments = cli::arguments_parser()
